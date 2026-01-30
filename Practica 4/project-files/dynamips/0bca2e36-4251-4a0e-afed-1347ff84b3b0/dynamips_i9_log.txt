@@ -1,0 +1,58 @@
+Oct 09 09:28:40.778 HYPERVISOR: Release 0.2.11-x86/Windows (tag 2014021017)
+Oct 09 09:28:40.780 HYPERVISOR: Started on IP = localhost, TCP port = 54211.
+Oct 09 09:28:41.225 HYPERVISOR: exec_cmd: hypervisor version 
+Oct 09 09:28:41.227 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\muniv\GNS3\projects\Practica 4\project-files\dynamips 
+Oct 09 09:28:41.227 GENERAL: working_dir=C:\Users\muniv\GNS3\projects\Practica 4\project-files\dynamips
+Oct 09 09:28:41.228 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\muniv\GNS3\projects\Practica 4\project-files\dynamips\ee05dd74-1499-4f80-baae-f7c1048603cb 
+Oct 09 09:28:41.228 GENERAL: working_dir=C:\Users\muniv\GNS3\projects\Practica 4\project-files\dynamips\ee05dd74-1499-4f80-baae-f7c1048603cb
+Oct 09 09:28:41.229 HYPERVISOR: exec_cmd: vm create R11 10 c7200 
+Oct 09 09:28:41.232 VM: VM R11 created.
+Oct 09 09:28:41.233 HYPERVISOR: exec_cmd: vm set_con_tcp_port R11 5001 
+Oct 09 09:28:41.234 HYPERVISOR: exec_cmd: c7200 get_mac_addr R11 
+Oct 09 09:28:41.234 HYPERVISOR: exec_cmd: vm get_status R11 
+Oct 09 09:28:41.235 HYPERVISOR: exec_cmd: vm slot_add_binding R11 0 0 C7200-IO-FE 
+Oct 09 09:28:41.237 HYPERVISOR: exec_cmd: vm set_disk0 R11 0 
+Oct 09 09:28:41.238 HYPERVISOR: exec_cmd: vm set_exec_area R11 64 
+Oct 09 09:28:41.240 HYPERVISOR: exec_cmd: vm get_status R11 
+Oct 09 09:28:41.240 HYPERVISOR: exec_cmd: vm set_idle_pc R11 0x608927c0 
+Oct 09 09:28:41.243 HYPERVISOR: exec_cmd: vm set_ios R11 C:/Users/muniv/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.bin 
+Oct 09 09:28:41.245 HYPERVISOR: exec_cmd: c7200 set_mac_addr R11 ca0a.0cf4.0000 
+Oct 09 09:28:41.246 HYPERVISOR: exec_cmd: vm set_nvram R11 512 
+Oct 09 09:28:41.248 HYPERVISOR: exec_cmd: vm set_ram R11 512 
+Oct 09 09:28:41.249 HYPERVISOR: exec_cmd: vm get_status R11 
+Oct 09 09:28:41.249 HYPERVISOR: exec_cmd: vm slot_add_binding R11 1 0 PA-2FE-TX 
+Oct 09 09:28:41.250 HYPERVISOR: exec_cmd: vm get_status R11 
+Oct 09 09:28:41.251 HYPERVISOR: exec_cmd: vm slot_add_binding R11 2 0 PA-GE 
+Oct 09 09:28:41.253 HYPERVISOR: exec_cmd: vm get_status R11 
+Oct 09 09:28:41.254 HYPERVISOR: exec_cmd: vm slot_add_binding R11 3 0 PA-4T+ 
+Oct 09 09:28:41.255 HYPERVISOR: exec_cmd: vm get_status R11 
+Oct 09 09:28:41.256 HYPERVISOR: exec_cmd: vm slot_add_binding R11 4 0 PA-8E 
+Oct 09 09:28:41.257 HYPERVISOR: exec_cmd: vm get_status R11 
+Oct 09 09:28:41.257 HYPERVISOR: exec_cmd: vm slot_add_binding R11 5 0 PA-2FE-TX 
+Oct 09 09:28:41.260 HYPERVISOR: exec_cmd: vm get_status R11 
+Oct 09 09:28:41.260 HYPERVISOR: exec_cmd: vm slot_add_binding R11 6 0 PA-2FE-TX 
+Oct 09 09:28:45.869 HYPERVISOR: exec_cmd: nio create_udp udp-119c4590-2623-464e-92e6-1dc3823c2a5a 10016 127.0.0.1 10017 
+Oct 09 09:28:46.179 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R11 1 0 udp-119c4590-2623-464e-92e6-1dc3823c2a5a 
+Oct 09 09:28:46.180 HYPERVISOR: exec_cmd: vm get_status R11 
+Oct 09 09:31:24.925 HYPERVISOR: exec_cmd: nio create_udp udp-36fe0934-f169-4e7e-8b2c-8efc7337008c 10086 127.0.0.1 10087 
+Oct 09 09:31:24.932 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R11 0 0 udp-36fe0934-f169-4e7e-8b2c-8efc7337008c 
+Oct 09 09:31:24.933 HYPERVISOR: exec_cmd: vm get_status R11 
+Oct 09 09:33:13.789 HYPERVISOR: exec_cmd: vm set_ghost_status R11 2 
+Oct 09 09:33:13.791 HYPERVISOR: exec_cmd: vm set_ghost_file R11 C:\Users\muniv\GNS3\projects\Practica 4\project-files\dynamips\c7200-a3jk9s-mz.124-25g.bin-512.ghost 
+Oct 09 09:33:13.792 HYPERVISOR: exec_cmd: vm get_status R11 
+Oct 09 09:33:13.793 HYPERVISOR: exec_cmd: vm set_config R11 configs\i10_startup-config.cfg 
+Oct 09 09:33:13.794 HYPERVISOR: exec_cmd: vm start R11 
+Oct 09 09:33:45.487 HYPERVISOR: exec_cmd: vm extract_config R11 
+Oct 09 09:34:15.479 HYPERVISOR: exec_cmd: vm extract_config R11 
+Oct 09 10:58:10.971 HYPERVISOR: exec_cmd: vm extract_config R11 
+Oct 09 11:17:52.230 HYPERVISOR: exec_cmd: vm get_status R11 
+Oct 09 11:17:52.230 HYPERVISOR: exec_cmd: vm stop R11 
+Oct 09 11:17:52.488 VM: VM R11 shutdown.
+Oct 09 11:17:52.491 HYPERVISOR: exec_cmd: vm extract_config R11 
+Oct 09 11:17:53.691 HYPERVISOR: exec_cmd: vm get_status R11 
+Oct 09 11:17:53.694 HYPERVISOR: exec_cmd: vm extract_config R11 
+Oct 09 11:17:53.699 HYPERVISOR: exec_cmd: vm delete R11 
+Oct 09 11:17:53.699 VM: VM R11 destroyed.
+Oct 09 11:17:53.703 HYPERVISOR: exec_cmd: hypervisor stop 
+Oct 09 11:17:54.096 HYPERVISOR: Stopped.
+Oct 09 11:17:54.098 GENERAL: reset done.

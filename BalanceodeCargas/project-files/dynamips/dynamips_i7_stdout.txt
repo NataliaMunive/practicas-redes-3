@@ -1,0 +1,2 @@
+      2 [main] dynamips 19780 C:\Users\muniv\Downloads\dynamips-0.2.11-x86-cygwin\dynamips-0.2.11-x86-cygwin\dynamips.exe: *** fatal error - Internal error: TP_NUM_C_BUFS too small: 6422585 > 10
+   6018 [main] dynamips 19780 cygwin_exception::open_stackdumpfile: Dumping stack trace to dynamips.exe.stackdump

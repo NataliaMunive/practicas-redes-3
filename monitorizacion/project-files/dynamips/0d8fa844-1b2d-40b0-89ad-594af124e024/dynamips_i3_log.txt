@@ -1,0 +1,57 @@
+Dec 01 14:52:03.455 HYPERVISOR: Release 0.2.11-x86/Windows (tag 2014021017)
+Dec 01 14:52:03.458 HYPERVISOR: Started on IP = localhost, TCP port = 61379.
+Dec 01 14:52:03.920 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 01 14:52:03.921 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\muniv\GNS3\projects\monitorizacion\project-files\dynamips 
+Dec 01 14:52:03.921 GENERAL: working_dir=C:\Users\muniv\GNS3\projects\monitorizacion\project-files\dynamips
+Dec 01 14:52:03.921 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\muniv\GNS3\projects\monitorizacion\project-files\dynamips\0d8fa844-1b2d-40b0-89ad-594af124e024 
+Dec 01 14:52:03.922 GENERAL: working_dir=C:\Users\muniv\GNS3\projects\monitorizacion\project-files\dynamips\0d8fa844-1b2d-40b0-89ad-594af124e024
+Dec 01 14:52:03.922 HYPERVISOR: exec_cmd: vm create R3 3 c7200 
+Dec 01 14:52:03.925 VM: VM R3 created.
+Dec 01 14:52:03.926 HYPERVISOR: exec_cmd: vm set_con_tcp_port R3 5002 
+Dec 01 14:52:03.927 HYPERVISOR: exec_cmd: c7200 get_mac_addr R3 
+Dec 01 14:52:03.927 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 01 14:52:03.928 HYPERVISOR: exec_cmd: vm slot_add_binding R3 0 0 C7200-IO-FE 
+Dec 01 14:52:03.930 HYPERVISOR: exec_cmd: vm set_disk0 R3 0 
+Dec 01 14:52:03.931 HYPERVISOR: exec_cmd: vm set_exec_area R3 64 
+Dec 01 14:52:03.933 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 01 14:52:03.933 HYPERVISOR: exec_cmd: vm set_idle_pc R3 0x60796358 
+Dec 01 14:52:03.936 HYPERVISOR: exec_cmd: vm set_ios R3 C:/Users/muniv/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Dec 01 14:52:03.937 HYPERVISOR: exec_cmd: c7200 set_mac_addr R3 ca03.5ab0.0000 
+Dec 01 14:52:03.938 HYPERVISOR: exec_cmd: vm set_nvram R3 512 
+Dec 01 14:52:03.939 HYPERVISOR: exec_cmd: vm set_ram R3 512 
+Dec 01 14:52:03.940 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 01 14:52:03.941 HYPERVISOR: exec_cmd: vm slot_add_binding R3 1 0 PA-2FE-TX 
+Dec 01 14:52:03.942 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 01 14:52:03.942 HYPERVISOR: exec_cmd: vm slot_add_binding R3 2 0 PA-GE 
+Dec 01 14:52:03.943 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 01 14:52:03.943 HYPERVISOR: exec_cmd: vm slot_add_binding R3 3 0 PA-4T+ 
+Dec 01 14:52:03.944 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 01 14:52:03.945 HYPERVISOR: exec_cmd: vm slot_add_binding R3 4 0 PA-8T 
+Dec 01 14:52:03.945 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 01 14:52:03.947 HYPERVISOR: exec_cmd: vm slot_add_binding R3 5 0 PA-2FE-TX 
+Dec 01 14:52:03.948 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 01 14:52:03.948 HYPERVISOR: exec_cmd: vm slot_add_binding R3 6 0 PA-2FE-TX 
+Dec 01 14:52:05.128 HYPERVISOR: exec_cmd: nio create_udp udp-307d79b9-6149-4605-8bbd-ef31f449a9b1 10004 127.0.0.1 10005 
+Dec 01 14:52:05.382 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3 0 0 udp-307d79b9-6149-4605-8bbd-ef31f449a9b1 
+Dec 01 14:52:05.383 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 01 14:52:06.313 HYPERVISOR: exec_cmd: nio create_udp udp-b1e9fdef-b6b8-457b-b4af-93725eded123 10028 127.0.0.1 10029 
+Dec 01 14:52:06.319 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3 1 0 udp-b1e9fdef-b6b8-457b-b4af-93725eded123 
+Dec 01 14:52:06.321 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 01 14:52:06.403 HYPERVISOR: exec_cmd: nio create_udp udp-cc361002-a42b-4eae-a59b-eb29701025d8 10032 127.0.0.1 10033 
+Dec 01 14:52:06.409 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3 1 1 udp-cc361002-a42b-4eae-a59b-eb29701025d8 
+Dec 01 14:52:06.409 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 01 14:54:20.672 HYPERVISOR: exec_cmd: vm set_ios R3 C:/Users/muniv/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Dec 01 14:54:20.674 HYPERVISOR: exec_cmd: vm rename R3 DESTINO2 
+Dec 01 14:54:20.775 HYPERVISOR: exec_cmd: vm set_ios DESTINO2 C:/Users/muniv/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Dec 01 14:56:50.177 HYPERVISOR: exec_cmd: vm set_ghost_status DESTINO2 2 
+Dec 01 14:56:50.178 HYPERVISOR: exec_cmd: vm set_ghost_file DESTINO2 C:\Users\muniv\GNS3\projects\monitorizacion\project-files\dynamips\c7200-a3jk9s-mz.124-25g.image-512.ghost 
+Dec 01 14:56:50.179 HYPERVISOR: exec_cmd: vm get_status DESTINO2 
+Dec 01 14:56:50.181 HYPERVISOR: exec_cmd: vm set_config DESTINO2 configs\i3_startup-config.cfg 
+Dec 01 14:56:50.182 HYPERVISOR: exec_cmd: vm start DESTINO2 
+Dec 01 14:57:20.471 HYPERVISOR: exec_cmd: vm extract_config DESTINO2 
+Dec 01 15:08:50.507 HYPERVISOR: exec_cmd: vm extract_config DESTINO2 
+Dec 01 11:07:44.562 HYPERVISOR: exec_cmd: vm get_status DESTINO2 
+Dec 01 11:07:44.565 HYPERVISOR: exec_cmd: vm stop DESTINO2 
+Dec 01 11:07:54.597 HYPERVISOR: exec_cmd: vm extract_config DESTINO2 
+Dec 01 11:07:55.629 HYPERVISOR: Stopped.
+Dec 01 11:08:05.685 GENERAL: reset done.

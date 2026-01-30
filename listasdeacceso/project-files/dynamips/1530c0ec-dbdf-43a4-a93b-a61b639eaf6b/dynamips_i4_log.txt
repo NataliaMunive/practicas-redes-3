@@ -1,0 +1,42 @@
+Nov 03 08:55:36.485 HYPERVISOR: Release 0.2.11-x86/Windows (tag 2014021017)
+Nov 03 08:55:36.487 HYPERVISOR: Started on IP = localhost, TCP port = 57854.
+Nov 03 08:55:36.936 HYPERVISOR: exec_cmd: hypervisor version 
+Nov 03 08:55:36.937 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\muniv\GNS3\projects\listasdeacceso\project-files\dynamips 
+Nov 03 08:55:36.938 GENERAL: working_dir=C:\Users\muniv\GNS3\projects\listasdeacceso\project-files\dynamips
+Nov 03 08:55:36.938 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\muniv\GNS3\projects\listasdeacceso\project-files\dynamips\0482b083-016d-4799-b486-be527c013f24 
+Nov 03 08:55:36.939 GENERAL: working_dir=C:\Users\muniv\GNS3\projects\listasdeacceso\project-files\dynamips\0482b083-016d-4799-b486-be527c013f24
+Nov 03 08:55:36.939 HYPERVISOR: exec_cmd: vm create R4 3 c7200 
+Nov 03 08:55:36.944 VM: VM R4 created.
+Nov 03 08:55:36.945 HYPERVISOR: exec_cmd: vm set_con_tcp_port R4 5009 
+Nov 03 08:55:36.945 HYPERVISOR: exec_cmd: c7200 get_mac_addr R4 
+Nov 03 08:55:36.946 HYPERVISOR: exec_cmd: vm get_status R4 
+Nov 03 08:55:36.946 HYPERVISOR: exec_cmd: vm slot_add_binding R4 0 0 C7200-IO-FE 
+Nov 03 08:55:36.948 HYPERVISOR: exec_cmd: vm set_disk0 R4 0 
+Nov 03 08:55:36.949 HYPERVISOR: exec_cmd: vm set_exec_area R4 64 
+Nov 03 08:55:36.951 HYPERVISOR: exec_cmd: vm get_status R4 
+Nov 03 08:55:36.951 HYPERVISOR: exec_cmd: vm set_idle_pc R4 0x608927c0 
+Nov 03 08:55:36.953 HYPERVISOR: exec_cmd: vm set_ios R4 C:/Users/muniv/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.bin 
+Nov 03 08:55:36.955 HYPERVISOR: exec_cmd: c7200 set_mac_addr R4 ca03.53a8.0000 
+Nov 03 08:55:36.956 HYPERVISOR: exec_cmd: vm set_nvram R4 512 
+Nov 03 08:55:36.958 HYPERVISOR: exec_cmd: vm set_ram R4 512 
+Nov 03 08:55:36.960 HYPERVISOR: exec_cmd: vm get_status R4 
+Nov 03 08:55:36.960 HYPERVISOR: exec_cmd: vm slot_add_binding R4 1 0 PA-2FE-TX 
+Nov 03 08:55:36.961 HYPERVISOR: exec_cmd: vm get_status R4 
+Nov 03 08:55:36.961 HYPERVISOR: exec_cmd: vm slot_add_binding R4 2 0 PA-GE 
+Nov 03 08:55:36.963 HYPERVISOR: exec_cmd: vm get_status R4 
+Nov 03 08:55:36.963 HYPERVISOR: exec_cmd: vm slot_add_binding R4 3 0 PA-4T+ 
+Nov 03 08:55:36.965 HYPERVISOR: exec_cmd: vm get_status R4 
+Nov 03 08:55:36.966 HYPERVISOR: exec_cmd: vm slot_add_binding R4 4 0 PA-8E 
+Nov 03 08:55:36.967 HYPERVISOR: exec_cmd: vm get_status R4 
+Nov 03 08:55:36.967 HYPERVISOR: exec_cmd: vm slot_add_binding R4 5 0 PA-2FE-TX 
+Nov 03 08:55:36.969 HYPERVISOR: exec_cmd: vm get_status R4 
+Nov 03 08:55:36.969 HYPERVISOR: exec_cmd: vm slot_add_binding R4 6 0 PA-2FE-TX 
+Nov 03 09:01:28.382 HYPERVISOR: exec_cmd: vm get_status R4 
+Nov 03 09:01:28.383 HYPERVISOR: exec_cmd: vm extract_config R4 
+Nov 03 09:01:28.427 HYPERVISOR: exec_cmd: vm get_status R4 
+Nov 03 09:01:28.432 HYPERVISOR: exec_cmd: vm extract_config R4 
+Nov 03 09:01:28.433 HYPERVISOR: exec_cmd: vm delete R4 
+Nov 03 09:01:28.433 VM: VM R4 destroyed.
+Nov 03 09:01:28.471 HYPERVISOR: exec_cmd: hypervisor stop 
+Nov 03 09:01:28.925 HYPERVISOR: Stopped.
+Nov 03 09:01:28.925 GENERAL: reset done.

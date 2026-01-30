@@ -1,0 +1,16 @@
+Oct 15 20:51:26.312 HYPERVISOR: Release 0.2.11-x86/Windows (tag 2014021017)
+Oct 15 20:51:26.314 HYPERVISOR: Started on IP = localhost, TCP port = 64817.
+Oct 15 20:51:26.702 HYPERVISOR: exec_cmd: hypervisor version 
+Oct 15 20:51:26.703 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\muniv\GNS3\projects\Ejemplo1EIGRP\project-files\dynamips 
+Oct 15 20:51:26.717 GENERAL: working_dir=C:\Users\muniv\GNS3\projects\Ejemplo1EIGRP\project-files\dynamips
+Oct 15 20:51:26.719 HYPERVISOR: exec_cmd: ethsw create Switch1 
+Oct 15 20:51:29.970 HYPERVISOR: exec_cmd: nio create_udp udp-9b987589-e429-42f3-840c-675fbf542ea9 10001 127.0.0.1 10000 
+Oct 15 20:51:29.981 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-9b987589-e429-42f3-840c-675fbf542ea9 
+Oct 15 20:51:29.991 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-9b987589-e429-42f3-840c-675fbf542ea9 1 
+Oct 15 20:51:30.732 HYPERVISOR: exec_cmd: nio create_udp udp-aa9fd292-51cd-42e0-b8ed-081d02e30a45 10008 127.0.0.1 10009 
+Oct 15 20:51:30.733 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-aa9fd292-51cd-42e0-b8ed-081d02e30a45 
+Oct 15 20:51:30.750 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-aa9fd292-51cd-42e0-b8ed-081d02e30a45 1 
+Oct 15 21:11:37.410 HYPERVISOR: exec_cmd: ethsw delete Switch1 
+Oct 15 21:11:37.453 HYPERVISOR: exec_cmd: hypervisor stop 
+Oct 15 21:11:37.595 HYPERVISOR: Stopped.
+Oct 15 21:11:37.596 GENERAL: reset done.

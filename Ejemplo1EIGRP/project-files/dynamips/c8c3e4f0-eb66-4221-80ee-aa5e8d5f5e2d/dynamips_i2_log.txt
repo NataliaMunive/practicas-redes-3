@@ -1,0 +1,76 @@
+Oct 15 20:51:26.918 HYPERVISOR: Release 0.2.11-x86/Windows (tag 2014021017)
+Oct 15 20:51:26.920 HYPERVISOR: Started on IP = localhost, TCP port = 64821.
+Oct 15 20:51:27.378 HYPERVISOR: exec_cmd: hypervisor version 
+Oct 15 20:51:27.380 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\muniv\GNS3\projects\Ejemplo1EIGRP\project-files\dynamips 
+Oct 15 20:51:27.380 GENERAL: working_dir=C:\Users\muniv\GNS3\projects\Ejemplo1EIGRP\project-files\dynamips
+Oct 15 20:51:27.380 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\muniv\GNS3\projects\Ejemplo1EIGRP\project-files\dynamips\513f1a84-940e-4972-81fa-7a5bb00ce88d 
+Oct 15 20:51:27.390 GENERAL: working_dir=C:\Users\muniv\GNS3\projects\Ejemplo1EIGRP\project-files\dynamips\513f1a84-940e-4972-81fa-7a5bb00ce88d
+Oct 15 20:51:27.390 HYPERVISOR: exec_cmd: vm create R1 1 c7200 
+Oct 15 20:51:27.394 VM: VM R1 created.
+Oct 15 20:51:27.396 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5002 
+Oct 15 20:51:27.396 HYPERVISOR: exec_cmd: c7200 get_mac_addr R1 
+Oct 15 20:51:27.397 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 20:51:27.397 HYPERVISOR: exec_cmd: vm slot_add_binding R1 0 0 C7200-IO-FE 
+Oct 15 20:51:27.398 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+Oct 15 20:51:27.399 HYPERVISOR: exec_cmd: vm set_exec_area R1 64 
+Oct 15 20:51:27.401 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 20:51:27.401 HYPERVISOR: exec_cmd: vm set_idle_pc R1 0x608927c0 
+Oct 15 20:51:27.403 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/muniv/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.bin 
+Oct 15 20:51:27.404 HYPERVISOR: exec_cmd: c7200 set_mac_addr R1 ca01.483c.0000 
+Oct 15 20:51:27.406 HYPERVISOR: exec_cmd: vm set_nvram R1 512 
+Oct 15 20:51:27.407 HYPERVISOR: exec_cmd: vm set_ram R1 512 
+Oct 15 20:51:27.408 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 20:51:27.408 HYPERVISOR: exec_cmd: vm slot_add_binding R1 1 0 PA-2FE-TX 
+Oct 15 20:51:27.410 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 20:51:27.410 HYPERVISOR: exec_cmd: vm slot_add_binding R1 2 0 PA-GE 
+Oct 15 20:51:27.411 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 20:51:27.413 HYPERVISOR: exec_cmd: vm slot_add_binding R1 3 0 PA-4T+ 
+Oct 15 20:51:27.414 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 20:51:27.415 HYPERVISOR: exec_cmd: vm slot_add_binding R1 4 0 PA-8E 
+Oct 15 20:51:27.416 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 20:51:27.416 HYPERVISOR: exec_cmd: vm slot_add_binding R1 5 0 PA-2FE-TX 
+Oct 15 20:51:27.417 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 20:51:27.418 HYPERVISOR: exec_cmd: vm slot_add_binding R1 6 0 PA-2FE-TX 
+Oct 15 20:51:27.420 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5002 
+Oct 15 20:51:31.125 HYPERVISOR: exec_cmd: nio create_udp udp-3c2b5d7b-bac1-4f9d-bf70-36b485142555 10014 127.0.0.1 10015 
+Oct 15 20:51:31.401 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 1 1 udp-3c2b5d7b-bac1-4f9d-bf70-36b485142555 
+Oct 15 20:51:31.402 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 20:51:31.626 HYPERVISOR: exec_cmd: nio create_udp udp-afa37a0b-2d4d-48fb-8a56-e762c2cafe09 10022 127.0.0.1 10023 
+Oct 15 20:51:31.632 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 1 0 udp-afa37a0b-2d4d-48fb-8a56-e762c2cafe09 
+Oct 15 20:51:31.633 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 20:51:31.798 HYPERVISOR: exec_cmd: nio create_udp udp-56a12599-bec3-46bc-a393-fa49e8d3a09d 10032 127.0.0.1 10033 
+Oct 15 20:51:31.803 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-56a12599-bec3-46bc-a393-fa49e8d3a09d 
+Oct 15 20:51:31.804 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 20:51:40.681 HYPERVISOR: exec_cmd: vm create Ghost 0 c7200 
+Oct 15 20:51:40.683 VM: VM Ghost created.
+Oct 15 20:51:40.765 HYPERVISOR: exec_cmd: vm set_ios Ghost C:/Users/muniv/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.bin 
+Oct 15 20:51:40.767 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+Oct 15 20:51:40.769 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost C:\Users\muniv\GNS3\projects\Ejemplo1EIGRP\project-files\dynamips\c7200-a3jk9s-mz.124-25g.bin-512.ghost 
+Oct 15 20:51:40.771 HYPERVISOR: exec_cmd: vm set_ram Ghost 512 
+Oct 15 20:51:40.773 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Oct 15 20:51:40.775 HYPERVISOR: exec_cmd: vm set_config Ghost configs\i0_startup-config.cfg 
+Oct 15 20:51:40.775 HYPERVISOR: exec_cmd: vm start Ghost 
+Oct 15 20:51:41.137 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Oct 15 20:51:41.140 HYPERVISOR: exec_cmd: vm stop Ghost 
+Oct 15 20:51:41.221 VM: VM Ghost shutdown.
+Oct 15 20:51:41.223 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+Oct 15 20:51:41.225 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+Oct 15 20:51:41.225 VM: VM Ghost destroyed.
+Oct 15 20:51:41.249 HYPERVISOR: exec_cmd: vm set_ghost_status R1 2 
+Oct 15 20:51:41.251 HYPERVISOR: exec_cmd: vm set_ghost_file R1 C:\Users\muniv\GNS3\projects\Ejemplo1EIGRP\project-files\dynamips\c7200-a3jk9s-mz.124-25g.bin-512.ghost 
+Oct 15 20:51:41.252 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 20:51:41.254 HYPERVISOR: exec_cmd: vm set_config R1 configs\i1_startup-config.cfg 
+Oct 15 20:51:41.256 HYPERVISOR: exec_cmd: vm start R1 
+Oct 15 21:11:16.492 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 21:11:16.497 HYPERVISOR: exec_cmd: vm stop R1 
+Oct 15 21:11:16.890 VM: VM R1 shutdown.
+Oct 15 21:11:16.892 HYPERVISOR: exec_cmd: vm extract_config R1 
+Oct 15 21:11:37.367 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 21:11:37.369 HYPERVISOR: exec_cmd: vm extract_config R1 
+Oct 15 21:11:37.778 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 15 21:11:37.779 HYPERVISOR: exec_cmd: vm extract_config R1 
+Oct 15 21:11:37.783 HYPERVISOR: exec_cmd: vm delete R1 
+Oct 15 21:11:37.783 VM: VM R1 destroyed.
+Oct 15 21:11:37.786 HYPERVISOR: exec_cmd: hypervisor stop 
+Oct 15 21:11:38.256 HYPERVISOR: Stopped.
+Oct 15 21:11:38.256 GENERAL: reset done.

@@ -1,0 +1,64 @@
+Nov 11 13:05:06.673 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Nov 11 13:05:06.677 HYPERVISOR: Started on IP = localhost, TCP port = 54831.
+Nov 11 13:05:07.159 HYPERVISOR: exec_cmd: hypervisor version 
+Nov 11 13:05:07.159 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\oldre\Documents\Data (D)\ESCOM\13TH SEMESTER\Redes III\EXPOS 2do Parcial\Expo 1\gns3\expo1\project-files\dynamips 
+Nov 11 13:05:07.161 GENERAL: working_dir=C:\Users\oldre\Documents\Data (D)\ESCOM\13TH SEMESTER\Redes III\EXPOS 2do Parcial\Expo 1\gns3\expo1\project-files\dynamips
+Nov 11 13:05:07.161 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\oldre\Documents\Data (D)\ESCOM\13TH SEMESTER\Redes III\EXPOS 2do Parcial\Expo 1\gns3\expo1\project-files\dynamips\dcce2fc7-d0f8-481a-aed9-33640de270f6 
+Nov 11 13:05:07.161 GENERAL: working_dir=C:\Users\oldre\Documents\Data (D)\ESCOM\13TH SEMESTER\Redes III\EXPOS 2do Parcial\Expo 1\gns3\expo1\project-files\dynamips\dcce2fc7-d0f8-481a-aed9-33640de270f6
+Nov 11 13:05:07.161 HYPERVISOR: exec_cmd: vm create R1 1 c7200 
+Nov 11 13:05:07.161 VM: VM R1 created.
+Nov 11 13:05:07.161 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5003 
+Nov 11 13:05:07.161 HYPERVISOR: exec_cmd: c7200 get_mac_addr R1 
+Nov 11 13:05:07.161 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:05:07.161 HYPERVISOR: exec_cmd: vm slot_add_binding R1 0 0 C7200-IO-FE 
+Nov 11 13:05:07.161 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+Nov 11 13:05:07.161 HYPERVISOR: exec_cmd: vm set_exec_area R1 64 
+Nov 11 13:05:07.161 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:05:07.161 HYPERVISOR: exec_cmd: vm set_idle_pc R1 0x60796358 
+Nov 11 13:05:07.169 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/oldre/GNS3/images/c7200-a3jk9s-mz.124-25g.bin 
+Nov 11 13:05:07.169 HYPERVISOR: exec_cmd: c7200 set_mac_addr R1 ca01.0870.0000 
+Nov 11 13:05:07.170 HYPERVISOR: exec_cmd: vm set_nvram R1 512 
+Nov 11 13:05:07.170 HYPERVISOR: exec_cmd: vm set_ram R1 512 
+Nov 11 13:05:07.172 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:05:07.172 HYPERVISOR: exec_cmd: vm slot_add_binding R1 1 0 PA-2FE-TX 
+Nov 11 13:05:07.172 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:05:07.172 HYPERVISOR: exec_cmd: vm slot_add_binding R1 2 0 PA-GE 
+Nov 11 13:05:07.172 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:05:07.172 HYPERVISOR: exec_cmd: vm slot_add_binding R1 3 0 PA-4T+ 
+Nov 11 13:05:07.172 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:05:07.172 HYPERVISOR: exec_cmd: vm slot_add_binding R1 4 0 PA-8T 
+Nov 11 13:05:07.172 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:05:07.172 HYPERVISOR: exec_cmd: vm slot_add_binding R1 5 0 PA-2FE-TX 
+Nov 11 13:05:07.172 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:05:07.172 HYPERVISOR: exec_cmd: vm slot_add_binding R1 6 0 PA-2FE-TX 
+Nov 11 13:05:07.831 HYPERVISOR: exec_cmd: nio create_udp udp-a78951b1-865e-4693-9294-24d91747f0cb 10004 127.0.0.1 10005 
+Nov 11 13:05:08.105 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-a78951b1-865e-4693-9294-24d91747f0cb 
+Nov 11 13:05:08.105 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:05:08.131 HYPERVISOR: exec_cmd: nio create_udp udp-4a0e0ef9-65ed-4699-9ec6-f2f4a90e1935 10008 127.0.0.1 10009 
+Nov 11 13:05:08.136 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 1 0 udp-4a0e0ef9-65ed-4699-9ec6-f2f4a90e1935 
+Nov 11 13:05:08.136 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:08:54.643 HYPERVISOR: exec_cmd: vm set_ghost_status R1 2 
+Nov 11 13:08:54.646 HYPERVISOR: exec_cmd: vm set_ghost_file R1 C:\Users\oldre\Documents\Data (D)\ESCOM\13TH SEMESTER\Redes III\EXPOS 2do Parcial\Expo 1\gns3\expo1\project-files\dynamips\c7200-a3jk9s-mz.124-25g.bin-512.ghost 
+Nov 11 13:08:54.646 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:08:54.646 HYPERVISOR: exec_cmd: vm set_config R1 configs\i1_startup-config.cfg 
+Nov 11 13:08:54.646 HYPERVISOR: exec_cmd: vm start R1 
+Nov 11 13:09:24.921 HYPERVISOR: exec_cmd: vm extract_config R1 
+Nov 11 13:10:05.751 HYPERVISOR: exec_cmd: vm set_ghost_status R1 2 
+Nov 11 13:10:05.753 HYPERVISOR: exec_cmd: vm set_ghost_file R1 C:\Users\oldre\Documents\Data (D)\ESCOM\13TH SEMESTER\Redes III\EXPOS 2do Parcial\Expo 1\gns3\expo1\project-files\dynamips\c7200-a3jk9s-mz.124-25g.bin-512.ghost 
+Nov 11 13:10:05.753 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:12:24.975 HYPERVISOR: exec_cmd: vm extract_config R1 
+Nov 11 13:13:54.997 HYPERVISOR: exec_cmd: vm extract_config R1 
+Nov 11 13:14:25.011 HYPERVISOR: exec_cmd: vm extract_config R1 
+Nov 11 13:41:38.417 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:41:38.417 HYPERVISOR: exec_cmd: vm stop R1 
+Nov 11 13:41:38.560 VM: VM R1 shutdown.
+Nov 11 13:41:38.560 HYPERVISOR: exec_cmd: vm extract_config R1 
+Nov 11 13:48:31.203 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:48:31.204 HYPERVISOR: exec_cmd: vm extract_config R1 
+Nov 11 13:48:31.576 HYPERVISOR: exec_cmd: vm get_status R1 
+Nov 11 13:48:31.577 HYPERVISOR: exec_cmd: vm extract_config R1 
+Nov 11 13:48:31.578 HYPERVISOR: exec_cmd: vm delete R1 
+Nov 11 13:48:31.578 VM: VM R1 destroyed.
+Nov 11 13:48:31.580 HYPERVISOR: exec_cmd: hypervisor stop 
+Nov 11 13:48:31.876 HYPERVISOR: Stopped.
+Nov 11 13:48:31.876 GENERAL: reset done.
